@@ -10,8 +10,12 @@ Telangana Open Source Dataset - Data Visualization using Tableau
 https://data.telangana.gov.in/dataset/tgspdcl-agriculture-consumption-data
 
 <img width="1499" height="976" alt="image" src="https://github.com/user-attachments/assets/f7cfa60c-240b-44ca-865f-e42d7748c2cb" />
-_________________________________________________________________________________________________________________________________________-
+__________________________________________________________________________________________________________________________________________
 side by side bar graph :
 <img width="1852" height="908" alt="image" src="https://github.com/user-attachments/assets/fe34baf2-be1d-44a7-ab21-15da3320b5fe" />
+___________________________________________________________________________________________________________________________________________
+stacked Bar Chart:
+<img width="1852" height="908" alt="image" src="https://github.com/user-attachments/assets/2a725345-49aa-44e7-9bfc-9e998aafef77" />
+____________________________________________________________________________________________________________________________________________
 
 
